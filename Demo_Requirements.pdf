@@ -1,0 +1,827 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 5094
+>>
+stream
+0.5670000000000001 w
+0 G
+0.9 0.49 0.5 rg
+0. 841.8899999999999864 595.2799999999999727 -62.3622047244094517 re
+f
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+1. g
+51.0236220472441033 802.2049606299212883 Td
+(colorwhistlePRD — Full Requirements Document) Tj
+ET
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0. g
+51.0236220472441033 751.1813385826771992 Td
+(Full Requirements Document) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 717.1655905511811397 Td
+(1. Executive Summary) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 694.4884251968503577 Td
+(This project involves the development of a dashboard application designed to centralize and streamline the) Tj
+T* (management of project-related documents and financial tracking. The dashboard will serve as a comprehensive) Tj
+T* (tool for monitoring Service Level Agreements \(SLA\), Non-Disclosure Agreements \(NDA\), proposals, invoice) Tj
+T* (breakups, and payment statuses. It will feature advanced filtering capabilities by client, currency, location, and) Tj
+T* (project status, thereby enhancing operational clarity and supporting informed business decisions.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 600.9451181102361943 Td
+(The initial phase will focus on delivering a Minimum Viable Product \(MVP\) that includes core functionalities such) Tj
+T* (as project creation and management, predefined document sections, invoice tracking, and payment status) Tj
+T* (monitoring. The dashboard will be developed using a modern web-based technology stack, ensuring scalability) Tj
+T* (and security to handle sensitive financial and legal data. Future phases will introduce additional features like) Tj
+T* (role-based access, automated reminders, and multi-currency analytics.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 507.4018110236219741 Td
+(2. Business Objectives) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 484.7246456692913057 Td
+(• Centralize project-related documents and financial tracking.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 467.716771653543276 Td
+(• Improve operational clarity and decision-making.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 450.7088976377952463 Td
+(• Enhance monitoring of SLA, NDA, proposals, and payment statuses.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 433.7010236220471597 Td
+(• Enable advanced filtering by client, currency, location, and project status.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 416.69314960629913 Td
+(• Reduce missed payments and improve revenue tracking.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 399.6852755905511003 Td
+(• Decrease dependency on external spreadsheets.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 374.1734645669290558 Td
+(3. Project Scope) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.196 g
+51.0236220472441033 351.4962992125983874 Td
+(In Scope) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 334.4884251968503008 Td
+(• Development of a centralized dashboard for project management.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 317.480551181102328 Td
+(• Predefined document sections for SLA, NDA, and proposals.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 300.4726771653542983 Td
+(• Invoice breakup tracking and payment status monitoring.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 283.4648031496062686 Td
+(• Advanced filtering by client, location, currency, date, and project status.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 266.4569291338582389 Td
+(• Summary view of revenue and pending payments.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.196 g
+51.0236220472441033 240.9451181102361943 Td
+(Out of Scope) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 223.9372440944881646 Td
+(• Role-based access control \(planned for future phases\).) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 206.9293700787401349 Td
+(• Automated reminders and document expiry alerts.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 189.9214960629919915 Td
+(• Accounting integrations and multi-currency analytics.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 172.9136220472439618 Td
+(• Reporting and export capabilities.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 147.4018110236219172 Td
+(4. Stakeholder Matrix) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 124.7246456692912489 Td
+( Stakeholder       | Role              | Responsibility                                      ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 107.7167716535432191 Td
+(-------------------|-------------------|-----------------------------------------------------) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 90.7088976377951894 Td
+( Business Owner    | Project Owner     | Define requirements, approve features and scope     ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 73.7010236220471597 Td
+( Finance Team      | User              | Manage invoice updates and payment status           ) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5577
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 790.8663779527558972 Td
+( Operations Team   | User              | Handle project updates and document uploads         ) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 765.3545669291338527 Td
+(5. Functional Requirements) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 742.6774015748030706 Td
+(• FR-001: The system shall allow users to create and manage projects with predefined document sections) Tj
+T* (\(SLA, NDA, Proposal\).) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 708.6616535433070112 Td
+(• FR-002: The system shall enable tracking of invoice breakups and monitoring of payment status.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 691.6537795275589815 Td
+(• FR-003: The system shall provide filtering capabilities by client, location, currency, date, and project status.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 674.6459055118109518 Td
+(• FR-004: The system shall display a summary view of revenue and pending payments.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 649.1340944881889072 Td
+(6. Non-Functional Requirements) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 626.4569291338582389 Td
+(• Performance: The dashboard shall be lightweight and responsive, with fast load times and efficient filtering.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 609.4490551181102092 Td
+(• Security: Secure authentication, encrypted storage, HTTPS, regular backups, and audit logging are) Tj
+T* (required.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 575.4333070866141497 Td
+(• Scalability: The system shall be scalable to accommodate a growing number of projects without) Tj
+T* (performance degradation.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 541.4175590551180903 Td
+(• Usability: The interface shall be intuitive and user-friendly for finance and operations teams.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 515.9057480314959321 Td
+(7. Timeline & Milestones) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 493.2285826771653205 Td
+( Milestone                   | Description                                              | Target Date ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 476.2207086614172908 Td
+(-----------------------------|----------------------------------------------------------|-------------) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 459.2128346456692611 Td
+( Requirements & UI Design    | Finalize requirements and design user interface          | Week 1      ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 442.2049606299212314 Td
+( Core Module Development     | Develop project management, documents, and invoice tracking | Week 2-4    ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 425.1970866141731449 Td
+( Filtering & Dashboard Summaries | Implement filtering and summary views                | Week 5      ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 408.1892125984251152 Td
+( Testing & Deployment        | Conduct testing, refinements, and deploy MVP             | Week 6      ) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 382.6774015748030706 Td
+(8. Constraints & Assumptions) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.196 g
+51.0236220472441033 360.0002362204724022 Td
+(Constraints) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 342.9923622047243725 Td
+(• Budget is moderate; avoid unnecessary complexity.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 325.9844881889763428 Td
+(• Technology preference for React/Next.js, Node.js or Python, and PostgreSQL.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 308.9766141732283131 Td
+(• Data security is critical due to financial and legal documents.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.196 g
+51.0236220472441033 283.4648031496062686 Td
+(Assumptions) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 266.4569291338582389 Td
+(• The initial team size will be small, with limited finance and operations users.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 249.4490551181102092 Td
+(• Future enhancements will be planned post-MVP stabilization.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 223.9372440944881646 Td
+(9. Success Criteria) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 201.2600787401573825 Td
+(• Improved operational clarity and financial tracking.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 184.2522047244093528 Td
+(• Reduced manual tracking and better visibility into pending payments.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 167.2443307086613231 Td
+(• Accurate revenue reporting and faster access to project documents.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 150.2364566929132934 Td
+(• Adoption by finance and operations teams.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+62.3622047244094517 133.2285826771652637 Td
+(• Reduced dependency on external spreadsheets.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.898 0.494 0.498 rg
+51.0236220472441033 107.7167716535432191 Td
+(10. Appendix — Requirements Interview Summary) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 85.0396062992125508 Td
+(Q: Describe your project in 2-3 sentences.  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 68.0317322834645211 Td
+(A: A dashboard application for managing project documents and financial tracking, with advanced filtering) Tj
+T* (capabilities.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 2010
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 782.3624409448818824 Td
+(Q: What problem does this dashboard solve, and what outcomes are you hoping to achieve?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 765.3545669291338527 Td
+(A: Centralizes project documents and financial tracking, improves clarity, prevents missed payments, and) Tj
+T* (supports better decisions.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 722.8348818897637784 Td
+(Q: What is the MVP, and what features might be added later?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 705.8270078740157487 Td
+(A: MVP includes project management, document sections, invoice tracking, and filtering. Future features include) Tj
+T* (role-based access and analytics.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 663.3073228346456744 Td
+(Q: Who are the stakeholders?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 646.2994488188976447 Td
+(A: Business owner, finance team, and operations team.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 620.7876377952754865 Td
+(Q: What is the timeline for the project?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 603.7797637795274568 Td
+(A: Launch MVP in 4-6 weeks, with future enhancements planned post-MVP.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 578.2679527559055259 Td
+(Q: Are there any constraints or technology preferences?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 561.2600787401574962 Td
+(A: Moderate budget, preference for modern web stack, and emphasis on data security.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 535.748267716535338 Td
+(Q: What are the success criteria?  ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 518.7403937007873083 Td
+(A: Improved clarity, reduced manual tracking, better payment visibility, and team adoption.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 484.7246456692913057 Td
+(*Document generated by colorwhistlePRD | 25 February 2026*) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R ]
+/Count 3
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+/F4 12 0 R
+/F5 13 0 R
+/F6 14 0 R
+/F7 15 0 R
+/F8 16 0 R
+/F9 17 0 R
+/F10 18 0 R
+/F11 19 0 R
+/F12 20 0 R
+/F13 21 0 R
+/F14 22 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+23 0 obj
+<<
+/Producer (jsPDF 4.2.0)
+/CreationDate (D:20260225155622+05'30')
+>>
+endobj
+24 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000013263 00000 n 
+0000015096 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000005298 00000 n 
+0000005435 00000 n 
+0000011064 00000 n 
+0000011201 00000 n 
+0000013332 00000 n 
+0000013457 00000 n 
+0000013588 00000 n 
+0000013722 00000 n 
+0000013860 00000 n 
+0000013984 00000 n 
+0000014113 00000 n 
+0000014245 00000 n 
+0000014381 00000 n 
+0000014509 00000 n 
+0000014636 00000 n 
+0000014765 00000 n 
+0000014898 00000 n 
+0000015000 00000 n 
+0000015348 00000 n 
+0000015434 00000 n 
+trailer
+<<
+/Size 25
+/Root 24 0 R
+/Info 23 0 R
+/ID [ <77D8DEE598DC2EF91C98182DEF92834D> <77D8DEE598DC2EF91C98182DEF92834D> ]
+>>
+startxref
+15538
+%%EOF
